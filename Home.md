@@ -1,6 +1,6 @@
 Welcome to the graph-exersizes wiki!
 
-[interesting links]  
+[[interesting links]]
 dfdfd
 
 
